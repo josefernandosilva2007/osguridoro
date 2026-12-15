@@ -1,0 +1,208 @@
+.report,
+.settings {
+  padding-bottom: 36px;
+}
+.stats {
+  display: flex;
+  justify-content: space-between;
+  gap: 24px;
+  flex-wrap: wrap;
+  padding: 30px 0;
+  border-block: 1px solid var(--line);
+}
+.stat {
+  display: grid;
+  gap: 6px;
+}
+.stat strong {
+  font-size: clamp(30px, 3.8vw, 76px);
+  letter-spacing: -0.065em;
+}
+.stat:first-child strong {
+  color: var(--accent);
+}
+.summary,
+.empty {
+  padding: 22px 0;
+  line-height: 1.8;
+}
+.empty {
+  font-size: 18px;
+  color: var(--muted);
+}
+.charts,
+.settings,
+.streak {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0 5vw;
+}
+article {
+  border-top: 1px solid var(--line);
+  padding: 26px 0;
+  min-width: 0;
+}
+article h3 {
+  margin-bottom: 22px;
+  font-size: 18px;
+  letter-spacing: -0.04em;
+}
+.bar {
+  display: grid;
+  align-items: center;
+  grid-template-columns: minmax(75px, 1fr) 2fr 74px;
+  gap: 8px;
+  font-size: 12px;
+  text-align: right;
+  margin-bottom: 12px;
+}
+.bar span {
+  text-align: left;
+  overflow-wrap: anywhere;
+}
+.bar div {
+  background: var(--surface);
+}
+.bar i {
+  display: block;
+  background: var(--red);
+  height: 10px;
+}
+.trend {
+  width: 100%;
+  max-height: 165px;
+}
+.heat {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(30px, 1fr));
+  gap: 4px;
+}
+.heat div,
+.month div {
+  background: var(--surface);
+  text-align: center;
+  padding: 10px 0;
+  font-size: 12px;
+}
+.streak {
+  align-items: center;
+  margin: auto 0;
+  padding: 42px 0;
+  gap: 54px 4vw;
+}
+.big div {
+  font-weight: 900;
+  font-size: clamp(120px, 17vw, 330px);
+  letter-spacing: -0.095em;
+  line-height: 0.9;
+}
+.big .star {
+  width: 0.4em;
+  vertical-align: top;
+  margin-left: 0.09em;
+}
+.big h2 {
+  margin: 20px 0 10px;
+  font-size: clamp(22px, 2.7vw, 62px);
+}
+.big span {
+  display: inline-block;
+  font: 600 clamp(23px, 2.3vw, 40px) Caveat;
+  transform: rotate(-4deg);
+  color: var(--accent);
+}
+.streak .stats {
+  grid-column: 1/-1;
+}
+.month {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  text-align: center;
+  gap: 4px;
+  margin: 18px 0;
+}
+.month small {
+  padding: 6px;
+}
+.month .hit {
+  background: var(--red);
+  text-decoration: underline;
+  color: white;
+}
+.month .today {
+  outline: 1px solid var(--ink);
+}
+.calendar h2 {
+  font-size: 20px;
+  text-transform: capitalize;
+}
+.settings article {
+  display: grid;
+  gap: 16px;
+}
+.settings article:first-child {
+  border: 0;
+}
+.settings label.row {
+  color: var(--ink);
+}
+.settings > div {
+  min-width: 0;
+}
+.note {
+  line-height: 1.6;
+}
+@media (max-width: 1050px) {
+  .settings,
+  .charts,
+  .streak {
+    grid-template-columns: 1fr;
+  }
+  .settings article:first-child {
+    border-top: 1px solid var(--line);
+  }
+  .big div {
+    font-size: 112px;
+  }
+  .streak {
+    gap: 26px;
+  }
+  .summary {
+    font-size: 12px;
+  }
+  .stat small {
+    font-size: 10px;
+  }
+  .stats {
+    gap: 14px;
+  }
+  .report .stat strong {
+    font-size: 26px;
+  }
+}
+.big div {
+  letter-spacing: -0.048em;
+}
+.calendar h2 {
+  text-transform: none;
+}
+.calendar h2::first-letter {
+  text-transform: uppercase;
+}
+.history {
+  border-top: 1px solid var(--line);
+  padding: 20px 0;
+}
+.history summary {
+  font-weight: 650;
+  margin-bottom: 12px;
+}
+.history .line {
+  padding: 12px 0;
+  border-top: 1px solid var(--line);
+  overflow-wrap: anywhere;
+}
+.history .line > div:last-child {
+  flex: none;
+  text-align: right;
+}

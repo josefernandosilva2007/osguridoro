@@ -1,0 +1,25 @@
+[package]
+name="osguridoro"
+version="1.0.0"
+edition="2021"
+[build-dependencies]
+tauri-build= { version = "2", features = [] }
+[dependencies]
+tauri= { version = "2", features = [] }
+serde_json="1"
+serde= {version="1",features= ["derive"] }
+rusqlite= {version="0.37",features= ["bundled"] }
+reqwest= {version="0.12",default-features=false,features= ["blocking", "json", "native-tls"] }
+base64="0.22"
+sha2="0.10"
+rand="0.8"
+url="2"
+open="5"
+rfd="0.15"
+keyring= {version="3",features= ["windows-native"] }
+tauri-plugin-notification="2"
+tauri-plugin-single-instance="2"
+[profile.release]
+opt-level=2
+strip=true
+
